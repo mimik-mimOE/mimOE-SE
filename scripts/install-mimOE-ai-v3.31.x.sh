@@ -50,7 +50,7 @@ set -e
 # --- versions --------------------------------------------------------
 
 # The release id (BOM). The runtime and the addon set are published under it.
-RELEASE="v3.31.93"
+RELEASE="v3.31.100"
 
 # mimoe-setup has its own cadence (separate repo, separate version).
 SETUP_VERSION="v0.9.2"
@@ -61,8 +61,8 @@ SETUP_VERSION="v0.9.2"
 # discovers its version by running `mcp_shell --version`.
 # In a channel install these come from index.json; here they are the
 # bootstrap default.
-EXT_LLAMACPP_VERSION="v1.48.0"
-EXT_ONNX_VERSION="v1.5.1"
+EXT_LLAMACPP_VERSION="v1.48.1"
+EXT_ONNX_VERSION="v1.6.1"
 EXT_MCP_SHELL_VERSION="v0.1.6"
 
 # --- package name grammar --------------------------------------------
